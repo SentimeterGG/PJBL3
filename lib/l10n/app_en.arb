@@ -1,0 +1,23 @@
+{
+  "onBoardingButtonText": "Let's Start",
+  "onBoardingTitle": "Learn Javanese the Fun Way",
+  "onBoardingSubtitle": "Track your progress as you grow more confident in recognizing and understanding Javanese.",
+  "signInText": "Login",
+  "signInSubText": "Let's start your journey!",
+  "signInGoogle": "Login with Google",
+  "signInFace": "Login with Facebook",
+  "signInSuccess": "Login successfully",
+  "signInFailed": "Invalid username or password",
+  "signUpText": "Join Us",
+  "signUpSubText": "Learn, grow, and explore with us",
+  "signUpGoogle": "Join with Google",
+  "signUpFace": "Join with Facebook",
+  "forgetPass": "Forget Password?",
+  "dontHaveAcc": "Don't have account? ",
+  "haveAcc": "Already have an account? ",
+  "pickYourJava": "Pick Your Java\nProvince",
+  "eastJava" :  "East Java",
+  "centralJava" :  "Central Java",
+  "westJava" :  "West Java"
+}
+
